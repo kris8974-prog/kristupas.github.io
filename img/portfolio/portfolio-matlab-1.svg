@@ -1,0 +1,64 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8e44ad"/>
+      <stop offset="100%" stop-color="#6a1b9a"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f1c40f"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ff7f32"/>
+      <stop offset="100%" stop-color="#e65d00"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1e90ff"/>
+      <stop offset="100%" stop-color="#0f6ecf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#101317"/>
+  <g stroke="#dfe6ec" stroke-width="1" opacity="0.35">
+    <line x1="60" y1="60" x2="740" y2="60"/>
+    <line x1="60" y1="120" x2="740" y2="120"/>
+    <line x1="60" y1="180" x2="740" y2="180"/>
+    <line x1="60" y1="240" x2="740" y2="240"/>
+    <line x1="60" y1="300" x2="740" y2="300"/>
+    <line x1="60" y1="360" x2="740" y2="360"/>
+    <line x1="60" y1="420" x2="740" y2="420"/>
+    <line x1="120" y1="40" x2="120" y2="440"/>
+    <line x1="220" y1="40" x2="220" y2="440"/>
+    <line x1="320" y1="40" x2="320" y2="440"/>
+    <line x1="420" y1="40" x2="420" y2="440"/>
+    <line x1="520" y1="40" x2="520" y2="440"/>
+    <line x1="620" y1="40" x2="620" y2="440"/>
+  </g>
+  <g fill="#f2f5f7" font-family="Arial, sans-serif" font-size="18">
+    <text x="28" y="438" fill="#f2f5f7">0</text>
+    <text x="36" y="360" fill="#f2f5f7">1</text>
+    <text x="36" y="300" fill="#f2f5f7">2</text>
+    <text x="36" y="240" fill="#f2f5f7">3</text>
+    <text x="96" y="468" fill="#f2f5f7">1</text>
+    <text x="196" y="468" fill="#f2f5f7">2</text>
+    <text x="296" y="468" fill="#f2f5f7">3</text>
+    <text x="396" y="468" fill="#f2f5f7">4</text>
+    <text x="496" y="468" fill="#f2f5f7">5</text>
+    <text x="596" y="468" fill="#f2f5f7">6</text>
+    <text x="10" y="28" fill="#f2f5f7" font-size="28">Reikšmė</text>
+  </g>
+  <path d="M60 420 L60 200 L220 170 L320 245 L420 195 L520 250 L620 150 L740 60 L740 420 Z" fill="url(#g1)" opacity="0.9"/>
+  <path d="M60 420 L60 250 L220 220 L320 240 L420 280 L520 210 L620 160 L740 110 L740 420 Z" fill="url(#g2)" opacity="0.9"/>
+  <path d="M60 420 L60 300 L220 280 L320 260 L420 240 L520 330 L620 300 L740 260 L740 420 Z" fill="url(#g3)" opacity="0.9"/>
+  <path d="M60 420 L60 340 L220 320 L320 300 L420 340 L520 360 L620 350 L740 330 L740 420 Z" fill="url(#g4)" opacity="0.9"/>
+  <g fill="#ffffff" font-family="Arial, sans-serif" font-size="18">
+    <rect x="620" y="45" width="120" height="110" fill="#191d23" stroke="#dfe6ec"/>
+    <rect x="635" y="62" width="18" height="18" fill="#8e44ad"/>
+    <text x="660" y="78">4 eilute</text>
+    <rect x="635" y="88" width="18" height="18" fill="#f1c40f"/>
+    <text x="660" y="104">3 eilute</text>
+    <rect x="635" y="114" width="18" height="18" fill="#ff7f32"/>
+    <text x="660" y="130">2 eilute</text>
+    <rect x="635" y="140" width="18" height="18" fill="#1e90ff"/>
+    <text x="660" y="156">1 eilute</text>
+  </g>
+</svg>
