@@ -78,7 +78,7 @@ progress::-moz-progress-bar { background: #77dfc7; }
 .kanban-column { padding: 20px; background: #142831; border: 1px solid #36505b; border-radius: 8px; }
 .kanban-column h2 { font-size: 1.3rem; margin-bottom: 24px; }
 .kanban-column h2 span { color: #b5cbd3; font-size: 1rem; }
-.skill-card { padding: 20px; background: #223b45; border-radius: 6px; border-top: 3px solid #e3c27d; margin-top: 16px; }
+.skill-card { padding: 20px; background: #223b45; border-radius: 0; border-top: 3px solid #e3c27d; margin-top: 16px; }
 .kanban-column:nth-child(2) .skill-card { border-color: #8ac9f4; }
 .kanban-column:nth-child(3) .skill-card { border-color: #77dfc7; }
 .skill-card h3 { font-size: 1.15rem; }
