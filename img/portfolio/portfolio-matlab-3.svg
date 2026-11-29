@@ -1,0 +1,45 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="surf1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0df2a4"/>
+      <stop offset="20%" stop-color="#5ce6ff"/>
+      <stop offset="40%" stop-color="#ffe66d"/>
+      <stop offset="60%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#ff4d2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="#101317"/>
+  <g stroke="#dfe6ec" stroke-width="1" opacity="0.4">
+    <line x1="120" y1="480" x2="760" y2="480"/>
+    <line x1="120" y1="480" x2="120" y2="140"/>
+    <line x1="120" y1="480" x2="760" y2="140"/>
+    <line x1="120" y1="330" x2="760" y2="330"/>
+    <line x1="120" y1="190" x2="760" y2="190"/>
+    <line x1="260" y1="480" x2="260" y2="140"/>
+    <line x1="420" y1="480" x2="420" y2="140"/>
+    <line x1="580" y1="480" x2="580" y2="140"/>
+    <line x1="260" y1="480" x2="600" y2="140"/>
+    <line x1="420" y1="480" x2="760" y2="140"/>
+    <line x1="120" y1="480" x2="420" y2="140"/>
+    <line x1="120" y1="330" x2="580" y2="140"/>
+  </g>
+  <g fill="#f2f5f7" font-family="Arial, sans-serif" font-size="20">
+    <text x="120" y="560" fill="#f2f5f7">-2</text>
+    <text x="300" y="560" fill="#f2f5f7">-1</text>
+    <text x="470" y="560" fill="#f2f5f7">0</text>
+    <text x="620" y="560" fill="#f2f5f7">1</text>
+    <text x="740" y="560" fill="#f2f5f7">2</text>
+    <text x="20" y="500" fill="#f2f5f7">0</text>
+    <text x="20" y="360" fill="#f2f5f7">0.01</text>
+    <text x="20" y="220" fill="#f2f5f7">0.02</text>
+  </g>
+  <path d="M120 480 L260 385 L420 480 L580 385 L760 480 L580 570 L420 480 L260 570 Z" fill="url(#surf1)" opacity="0.9"/>
+  <path d="M120 480 L260 385 L420 260 L580 385 L760 480" fill="none" stroke="#fff" stroke-width="2" opacity="0.7"/>
+  <path d="M120 480 L260 570 L420 480 L580 570 L760 480" fill="none" stroke="#fff" stroke-width="2" opacity="0.7"/>
+  <path d="M260 385 L260 570" fill="none" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <path d="M420 260 L420 480" fill="none" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <path d="M580 385 L580 570" fill="none" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <g fill="#f2f5f7" font-family="Arial, sans-serif" font-size="26">
+    <text x="205" y="120">f(x,y) = sin(|x+y|/20) e^{-|x+y|}</text>
+  </g>
+</svg>
